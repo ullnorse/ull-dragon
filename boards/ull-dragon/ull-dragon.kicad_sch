@@ -6056,12 +6056,20 @@
 		(uuid "3c8ddd73-065b-4160-80f6-fa707cff92a6")
 	)
 	(no_connect
+		(at 157.48 66.04)
+		(uuid "4608dad4-3040-47e8-9837-0674ddc7aadc")
+	)
+	(no_connect
 		(at 317.5 109.22)
 		(uuid "5ad34e59-dcc5-404d-b385-86e40e397ede")
 	)
 	(no_connect
 		(at 55.88 73.66)
 		(uuid "661656e4-2278-4ace-8056-957c84c23998")
+	)
+	(no_connect
+		(at 223.52 73.66)
+		(uuid "b24d9b08-c6ed-4c1f-88c0-604f4e13891b")
 	)
 	(no_connect
 		(at 55.88 76.2)
