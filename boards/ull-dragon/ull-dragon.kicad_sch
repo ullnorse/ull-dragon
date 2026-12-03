@@ -9828,7 +9828,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+		(property "Footprint" "ull-dragon:MountingHole_2.2mm_M2_Compact"
 			(at 203.2 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -10212,7 +10212,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+		(property "Footprint" "ull-dragon:MountingHole_2.2mm_M2_Compact"
 			(at 228.6 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -13139,7 +13139,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+		(property "Footprint" "ull-dragon:MountingHole_2.2mm_M2_Compact"
 			(at 190.5 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -13331,7 +13331,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+		(property "Footprint" "ull-dragon:MountingHole_2.2mm_M2_Compact"
 			(at 215.9 200.66 0)
 			(hide yes)
 			(show_name no)
