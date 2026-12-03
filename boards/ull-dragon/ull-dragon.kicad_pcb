@@ -768,6 +768,19 @@
 				)
 			)
 		)
+		(property "MPN" "BMI270"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "944ccb07-f2f1-4c11-91dd-64ad5daf43ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/75917366-68db-44b8-8f40-13775ddf8cce")
 		(sheetname "/")
 		(sheetfile "ull-dragon.kicad_sch")
@@ -2308,6 +2321,19 @@
 				)
 			)
 		)
+		(property "MPN" "CL05A225KO5NQNC"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a31c3a4c-ce29-4f47-9d87-001fbab9cabb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/f4fca25e-b9f7-4b62-b494-1241912732f0")
 		(sheetname "/")
@@ -2459,6 +2485,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "MMC5603NJ"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c4c056f2-c82d-4c46-aa75-23048bc149d3")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2761,7 +2800,7 @@
 				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "11" "12")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start 1.77 29.71)
@@ -2842,6 +2881,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "VBUS")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
 			(uuid "76cf76f3-be66-4804-9281-95854a0519fb")
 		)
 		(pad "2" thru_hole circle
@@ -2851,6 +2892,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+3V3")
+			(pinfunction "Pin_2_2")
+			(pintype "passive")
 			(uuid "c3352198-59e4-4ae9-b69b-eca228e744d3")
 		)
 		(pad "3" thru_hole circle
@@ -2860,6 +2903,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "Pin_3_3")
+			(pintype "passive")
 			(uuid "eb977ebc-d742-47d2-b950-79e524823542")
 		)
 		(pad "4" thru_hole circle
@@ -2869,6 +2914,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/BOOT")
+			(pinfunction "Pin_4_4")
+			(pintype "passive")
 			(uuid "094527d8-534a-493e-a99f-c084afbbe3dd")
 		)
 		(pad "5" thru_hole circle
@@ -2878,6 +2925,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IO18")
+			(pinfunction "Pin_5_5")
+			(pintype "passive")
 			(uuid "e567c604-7270-4dfd-8df7-cc7699b91d27")
 		)
 		(pad "6" thru_hole circle
@@ -2887,6 +2936,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IO19")
+			(pinfunction "Pin_6_6")
+			(pintype "passive")
 			(uuid "ab443c0c-ab87-4891-a73f-8be7cb6d7a01")
 		)
 		(pad "7" thru_hole circle
@@ -2896,6 +2947,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IO20")
+			(pinfunction "Pin_7_7")
+			(pintype "passive")
 			(uuid "1f1d02ec-f29e-40e0-be66-b4d68171cc97")
 		)
 		(pad "8" thru_hole circle
@@ -2905,6 +2958,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IO21")
+			(pinfunction "Pin_8_8")
+			(pintype "passive")
 			(uuid "b55fde50-19ce-4172-a76b-e3a118d18754")
 		)
 		(pad "9" thru_hole circle
@@ -2914,6 +2969,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IO22")
+			(pinfunction "Pin_9_9")
+			(pintype "passive")
 			(uuid "de65721b-aef7-4ff2-b3fc-bd15eae90f48")
 		)
 		(pad "10" thru_hole circle
@@ -2923,6 +2980,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IO23")
+			(pinfunction "Pin_10_10")
+			(pintype "passive")
 			(uuid "ee314f5c-0f93-4573-8921-cf9ac28d2b89")
 		)
 		(pad "11" thru_hole circle
@@ -2932,6 +2991,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/RXD0")
+			(pinfunction "Pin_11_11")
+			(pintype "passive")
 			(uuid "7d3a7bc0-1de7-49a1-83b4-fe1f2be5f588")
 		)
 		(pad "12" thru_hole circle
@@ -2941,6 +3002,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/TXD0")
+			(pinfunction "Pin_12_12")
+			(pintype "passive")
 			(uuid "f3fa1b05-8d29-406d-a40b-f1a896802732")
 		)
 		(embedded_fonts no)
@@ -3207,6 +3270,19 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "184f9b84-b7b0-42f3-8786-e09fc802ff51")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "BMP580"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "845bb317-e864-47c1-892d-98eba305ad0a")
 			(effects
 				(font
 					(size 1 1)
@@ -4109,6 +4185,19 @@
 				)
 			)
 		)
+		(property "MPN" "SHT40-AD1B-R3"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a48542e1-c89f-40e1-a5a3-45f41fa901ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/35e4c263-67d4-4bb5-9e58-bee90d2a8f76")
 		(sheetname "/")
 		(sheetfile "ull-dragon.kicad_sch")
@@ -4258,6 +4347,8 @@
 			(size 0.5 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/I2C_SDA")
+			(pinfunction "SDA_1")
+			(pintype "bidirectional")
 			(uuid "e9c7b7e1-f072-4ec2-b1bf-71dcfe6fe720")
 		)
 		(pad "2" smd rect
@@ -4265,6 +4356,8 @@
 			(size 0.5 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/I2C_SCL")
+			(pinfunction "SCL_2")
+			(pintype "input")
 			(uuid "88dff5bd-809c-4176-951d-3c1dbef353bd")
 		)
 		(pad "3" smd rect
@@ -4272,6 +4365,8 @@
 			(size 0.5 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "+3V3")
+			(pinfunction "VDD_3")
+			(pintype "power_in")
 			(uuid "5b997db6-fcbd-4922-ac0b-3cc38ae6fe92")
 		)
 		(pad "4" smd rect
@@ -4279,6 +4374,8 @@
 			(size 0.5 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "VSS_4")
+			(pintype "power_in")
 			(uuid "c40f9a81-1acc-463e-b3bf-eb85014ae0c0")
 		)
 		(zone
@@ -4395,6 +4492,7 @@
 				(pins "1")
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -4921,6 +5019,7 @@
 				(pins)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -5034,7 +5133,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr allow_soldermask_bridges)
+		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -6477,6 +6576,7 @@
 				(pins)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -6980,6 +7080,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "ESP32-C6-MINI-1-N4"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9c6dd74-e014-4626-8273-5dcc1f14cedc")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8502,6 +8615,19 @@
 				)
 			)
 		)
+		(property "MPN" "USBLC6-2SC6"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bd5022d8-eb3a-467e-b6cc-e69c4b546938")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/703adedd-9339-4f26-a199-69a2334cc21a")
 		(sheetname "/")
 		(sheetfile "ull-dragon.kicad_sch")
@@ -8856,6 +8982,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "TYPE-C-31-M-12"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62646a1f-1d63-4cd4-a05d-97e23c7e9958")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -9293,6 +9432,7 @@
 				(pins)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -9413,6 +9553,7 @@
 				(pins)
 			)
 		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -9930,7 +10071,7 @@
 			)
 		)
 		(zone_connect 1)
-		(attr allow_soldermask_bridges)
+		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_poly
@@ -10231,7 +10372,7 @@
 				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "11" "12")
 			)
 		)
-		(attr through_hole)
+		(attr through_hole exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -1.77 -1.77)
@@ -10312,6 +10453,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/EN")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
 			(uuid "ab4f5db0-7d51-4ba6-ab30-21f4657cfaa7")
 		)
 		(pad "2" thru_hole circle
@@ -10321,6 +10464,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IO2")
+			(pinfunction "Pin_2_2")
+			(pintype "passive")
 			(uuid "439c1e0a-aad0-4aa0-a4f7-efe5061b3def")
 		)
 		(pad "3" thru_hole circle
@@ -10330,6 +10475,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IO3")
+			(pinfunction "Pin_3_3")
+			(pintype "passive")
 			(uuid "9a277600-efbc-41af-9259-8d8e557385fa")
 		)
 		(pad "4" thru_hole circle
@@ -10339,6 +10486,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IO4")
+			(pinfunction "Pin_4_4")
+			(pintype "passive")
 			(uuid "35c39697-f055-45ef-9ee2-4b36f6dc9aac")
 		)
 		(pad "5" thru_hole circle
@@ -10348,6 +10497,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IO5")
+			(pinfunction "Pin_5_5")
+			(pintype "passive")
 			(uuid "0ec48e09-e0e0-445d-97c9-85bcda324c87")
 		)
 		(pad "6" thru_hole circle
@@ -10357,6 +10508,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IO0")
+			(pinfunction "Pin_6_6")
+			(pintype "passive")
 			(uuid "430ce627-7c76-4496-a871-6ebe54b8b5ee")
 		)
 		(pad "7" thru_hole circle
@@ -10366,6 +10519,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IO1")
+			(pinfunction "Pin_7_7")
+			(pintype "passive")
 			(uuid "d427d710-4248-4dee-834d-cffd2fb0bb64")
 		)
 		(pad "8" thru_hole circle
@@ -10375,6 +10530,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/I2C_SDA")
+			(pinfunction "Pin_8_8")
+			(pintype "passive")
 			(uuid "177a479b-0257-4a44-b4a3-02751c6ca97e")
 		)
 		(pad "9" thru_hole circle
@@ -10384,6 +10541,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/I2C_SCL")
+			(pinfunction "Pin_9_9")
+			(pintype "passive")
 			(uuid "1c2e2ae4-9190-4dec-88aa-a025c9bc5f6a")
 		)
 		(pad "10" thru_hole circle
@@ -10393,6 +10552,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IO14")
+			(pinfunction "Pin_10_10")
+			(pintype "passive")
 			(uuid "c33bd29a-8387-473d-88d4-9a224e3b4cae")
 		)
 		(pad "11" thru_hole circle
@@ -10402,6 +10563,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/IO15")
+			(pinfunction "Pin_11_11")
+			(pintype "passive")
 			(uuid "b0249c5d-de02-4720-aff7-b244f2c997e7")
 		)
 		(pad "12" thru_hole circle
@@ -10411,6 +10574,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "Pin_12_12")
+			(pintype "passive")
 			(uuid "e413839a-9c74-46bc-8a9a-19f4fa1d6bcf")
 		)
 		(embedded_fonts no)
