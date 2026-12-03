@@ -12776,7 +12776,7 @@
 	(symbol
 		(lib_name "Connector_Generic:Conn_01x09")
 		(lib_id "Connector_Generic:Conn_01x09")
-		(at 109.22 203.2 0)
+		(at 101.6 203.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12786,7 +12786,7 @@
 		(dnp no)
 		(uuid "86de61aa-7de4-4cc8-b926-a49d084e6822")
 		(property "Reference" "J3"
-			(at 109.22 190.5 0)
+			(at 101.6 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12796,7 +12796,7 @@
 			)
 		)
 		(property "Value" "LEFT"
-			(at 109.22 215.9 0)
+			(at 101.6 215.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12806,13 +12806,13 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical"
-			(at 109.22 203.2 0)
+			(at 101.6 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
 		)
 		(property "Datasheet" ""
-			(at 109.22 203.2 0)
+			(at 101.6 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12823,7 +12823,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x09, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 109.22 203.2 0)
+			(at 101.6 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
