@@ -9821,6 +9821,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "33593802-8574-4a27-84e6-395baa31bbea")
@@ -11251,6 +11256,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "A1"
 			(uuid "1cac5dcc-4668-488d-8acf-5dfa9b5d90a3")
@@ -11344,6 +11354,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "2b00fb87-e42c-4e83-a72d-ac81810d8a9d")
@@ -11775,6 +11790,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "c580c18a-e62b-459e-913f-e9e817bac6bc")
@@ -12102,6 +12122,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "3fd61a5a-95c6-4eaf-9ae0-84bd8666efe8")
@@ -12493,6 +12518,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "A1"
 			(uuid "6197c3ae-5172-48d1-a1a6-cf3643de0b2a")
@@ -14469,6 +14499,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "cb3231ba-c058-4b32-bd60-5a40c2cf2e5e")
@@ -15333,7 +15368,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAYNNNE"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 231.14 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15355,7 +15390,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C602037"
+		(property "LCSC" "C45783"
 			(at 231.14 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -15865,7 +15900,18 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A225KO5NQNC"
+		(property "MPN" "CL05A225MQ5NSNC"
+			(at 388.62 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C12530"
 			(at 388.62 45.72 0)
 			(hide yes)
 			(show_name no)
