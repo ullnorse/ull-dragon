@@ -39650,14 +39650,6 @@
 		(uuid "f52fc1d6-1564-487f-a24f-f8126c156402")
 	)
 	(via
-		(at 107.569304 123.752786)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+3V3")
-		(uuid "080ecaa7-13a6-4fa0-b648-a235ec4ee631")
-	)
-	(via
 		(at 108.28841 131.246809)
 		(size 0.6)
 		(drill 0.3)
