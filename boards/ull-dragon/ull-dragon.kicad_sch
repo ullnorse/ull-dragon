@@ -8799,9 +8799,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "0784842c-933e-4810-b22a-65109744e6c9")
 		(property "Reference" "JP2"
@@ -9683,9 +9683,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "337416d0-7f43-407f-826c-966eaf541170")
 		(property "Reference" "H2"
@@ -9815,6 +9815,12 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MPN" "SHT40-AD1B-R3"
+			(at 304.8 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 		)
 		(pin "1"
 			(uuid "33593802-8574-4a27-84e6-395baa31bbea")
@@ -10071,9 +10077,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "3b2807ef-918e-4874-a211-4447b5b42310")
 		(property "Reference" "H4"
@@ -11240,6 +11246,12 @@
 				)
 			)
 		)
+		(property "MPN" "MMC5603NJ"
+			(at 373.38 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
 		(pin "A1"
 			(uuid "1cac5dcc-4668-488d-8acf-5dfa9b5d90a3")
 		)
@@ -11326,6 +11338,12 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MPN" "ESP32-C6-MINI-1-N4"
+			(at 190.5 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 		)
 		(pin "1"
 			(uuid "2b00fb87-e42c-4e83-a72d-ac81810d8a9d")
@@ -11752,6 +11770,12 @@
 				)
 			)
 		)
+		(property "MPN" "USBLC6-2SC6"
+			(at 116.84 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
 		(pin "1"
 			(uuid "c580c18a-e62b-459e-913f-e9e817bac6bc")
 		)
@@ -11939,9 +11963,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "757ee24e-8988-4026-87df-69f1faa271e4")
 		(property "Reference" "TP1"
@@ -12072,6 +12096,12 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MPN" "BMI270"
+			(at 304.8 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 		)
 		(pin "1"
 			(uuid "3fd61a5a-95c6-4eaf-9ae0-84bd8666efe8")
@@ -12321,9 +12351,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "7873e9d0-fd66-45f5-811a-c3b4965fdb1e")
 		(property "Reference" "JP1"
@@ -12457,6 +12487,12 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MPN" "TYPE-C-31-M-12"
+			(at 40.64 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 		)
 		(pin "A1"
 			(uuid "6197c3ae-5172-48d1-a1a6-cf3643de0b2a")
@@ -12906,9 +12942,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "86e15d36-3803-460f-a7e8-1fe9ba708267")
 		(property "Reference" "H1"
@@ -13102,9 +13138,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "8a865532-3aac-4b75-953b-4135818bac38")
 		(property "Reference" "H3"
@@ -14428,6 +14464,12 @@
 				)
 			)
 		)
+		(property "MPN" "BMP580"
+			(at 373.38 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
 		(pin "1"
 			(uuid "cb3231ba-c058-4b32-bd60-5a40c2cf2e5e")
 		)
@@ -14587,10 +14629,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "c81168c2-5a93-43a5-a96c-ef42a58e3164")
 		(property "Reference" "J4"
 			(at 147.32 190.5 0)
@@ -15654,10 +15696,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "f2976f7c-57b3-4675-b3ad-559c7726c0bf")
 		(property "Reference" "J3"
 			(at 101.6 190.5 0)
@@ -15822,6 +15864,12 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "MPN" "CL05A225KO5NQNC"
+			(at 388.62 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 		)
 		(pin "1"
 			(uuid "38452026-7f6b-4004-b020-a21c240d99ed")
