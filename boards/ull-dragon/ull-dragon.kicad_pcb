@@ -9,6 +9,8 @@
 	(paper "A4")
 	(layers
 		(0 "F.Cu" signal)
+		(4 "In1.Cu" signal)
+		(6 "In2.Cu" signal)
 		(2 "B.Cu" signal)
 		(9 "F.Adhes" user "F.Adhesive")
 		(11 "B.Adhes" user "B.Adhesive")
@@ -8058,7 +8060,7 @@
 			(uuid "70cced03-d781-45a2-a8b3-93539153f632")
 		)
 		(zone
-			(layers "F.Cu" "B.Cu")
+			(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu")
 			(uuid "62726c88-f737-4d68-90c7-d5c0216e66f6")
 			(name "Antenna")
 			(hatch full 0.508)
@@ -11870,6 +11872,18 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(gr_rect
+		(start 100 100)
+		(end 122.86 143.18)
+		(radius 2.3)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "5855224f-5784-454c-8105-1373a861db10")
 	)
 	(embedded_fonts no)
 )
