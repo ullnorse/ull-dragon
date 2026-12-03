@@ -1,0 +1,21 @@
+{
+  "kind": "pcb",
+  "name": "ull-dragon dev board",
+  "source": "ull-dragon.kicad_pcb",
+  "qty": 5,
+  "options": {
+    "layers": 4,
+    "thickness_mm": 1.6,
+    "color": "blue",
+    "silkscreen": "white",
+    "finish": "enig",
+    "copper_oz": 1
+  },
+  "features": {
+    "width_mm": 22.86,
+    "height_mm": 43.18,
+    "min_drill_mm": 0.3,
+    "min_track_mm": 0.15,
+    "min_space_mm": 0.15
+  }
+}
