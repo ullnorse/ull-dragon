@@ -4770,14 +4770,14 @@
 		(layer "F.Cu")
 		(uuid "8c1e9039-e8b3-4045-8e70-945ab44d250d")
 		(transform
-			(translate 114.6 127.4)
+			(translate 114.6 127.25)
 			(rotate 180)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R9"
-			(at 63.395 91.195 180)
+			(at 63.395 91.045 180)
 			(layer "F.SilkS")
 			(uuid "9a2e2ece-c3c5-4ec6-a690-46b2e4a6c999")
 			(effects
@@ -4788,7 +4788,7 @@
 			)
 		)
 		(property "Value" "100kR"
-			(at 63.395 88.855 180)
+			(at 63.395 88.705 180)
 			(layer "F.Fab")
 			(uuid "4860733e-e09e-4eb6-bdf3-b038bbcc5766")
 			(effects
@@ -4799,7 +4799,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.395 90.025 180)
+			(at 63.395 89.875 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2f92caf3-4206-4702-bd35-aafadd444a29")
@@ -4810,7 +4810,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 63.395 90.025 180)
+			(at 63.395 89.875 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "825c9406-3f7a-41c4-bac8-188bbd2c56f6")
@@ -4824,7 +4824,7 @@
 			(at 0 0 180)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "28578d09-8167-4c83-9bcf-248e631855b9")
+			(uuid "c4537dc8-6e1b-470e-a06e-e3104ad1dd01")
 			(effects
 				(font
 					(size 1 1)
@@ -4837,7 +4837,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0a5c913b-ac9a-4361-8f57-b4bbe17a90b4")
+			(uuid "3fd3cd10-64a9-4254-ac67-6baeab4db465")
 			(effects
 				(font
 					(size 1 1)
@@ -4850,7 +4850,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "377c9929-9f28-4a52-ab23-895066077dd7")
+			(uuid "b3e40fac-7384-4358-8ec1-ba5eb4b75dec")
 			(effects
 				(font
 					(size 1 1)
@@ -4863,7 +4863,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4ccaa7ac-5a2a-44f5-85a3-37810412097f")
+			(uuid "c00ed9e0-79e6-4207-b674-34a242dc3de7")
 			(effects
 				(font
 					(size 1 1)
