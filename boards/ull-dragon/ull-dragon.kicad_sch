@@ -14612,7 +14612,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical"
+		(property "Footprint" "ull-dragon:PinHeader_1x12_P2.54mm_Vertical_NoSilk"
 			(at 147.32 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -15679,11 +15679,16 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical"
+		(property "Footprint" "ull-dragon:PinHeader_1x12_P2.54mm_Vertical_NoSilk"
 			(at 101.6 205.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 101.6 205.74 0)
