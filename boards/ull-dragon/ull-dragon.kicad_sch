@@ -19102,7 +19102,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+		(property "Footprint" "ull-dragon:SolderJumper-2_P0.9mm_Open_Pad0.6x0.8mm"
 			(at 347.98 213.36 0)
 			(hide yes)
 			(show_name no)
