@@ -6387,14 +6387,14 @@
 		(layer "F.Cu")
 		(uuid "9d90e19a-138b-4b99-a334-64975026a8d3")
 		(transform
-			(translate 114.7 128.88)
+			(translate 114.7 129)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "SMD Solder Jumper, 1x1.5mm, rounded Pads, 0.3mm gap, bridged with 1 copper strip")
 		(tags "net tie solder jumper bridged")
 		(property "Reference" "JP2"
-			(at 0 0.12 0)
+			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "d8f6c833-12a7-4d95-82ee-ac077ed2c7ab")
@@ -6406,7 +6406,7 @@
 			)
 		)
 		(property "Value" "BARO_INT"
-			(at 0 0.12 0)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "b6171c20-eaea-45d7-a19b-56c5f03bf66c")
 			(effects
@@ -6417,7 +6417,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0.12 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -6430,7 +6430,7 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
-			(at 0 0.12 0)
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
