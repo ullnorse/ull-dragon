@@ -119,7 +119,6 @@ F='F.SilkS'
 left=['RST','2','3','4','5','0','1','6','7','14','15','GND']
 right=['TX','RX','23','22','21','20','19','18','9','G','3V','5V']
 for i,t in enumerate(left):
-    # 14/15 are narrower so they stay clear of the fiducial beside them
     text(t,OX+2.3,Y1+i*PITCH,F,just='left',w=0.6 if t in('14','15') else 0.65)
 for i,t in enumerate(right):
     # power labels are narrow: C2 and U2 leave under 1 mm beside those pins
@@ -177,9 +176,6 @@ text('ATK/3000 DEF/2500',CX,OY+23.1,B,w=0.66,h=1.0,th=0.17)
 info=['SHT40 .... 0x44','BMI270 ... 0x68','MMC5603 .. 0x30','BMP580 ... 0x46','SDA 6 / SCL 7','LEDS 8 / BOOT 9']
 for i,t in enumerate(info): text(t,CX,OY+26.8+i*1.3,B,w=0.66,h=1.0)
 text('FEED ME 5V',CX,OY+38.9,B,w=0.8,h=1.0,th=0.17)
-# USB test pads on the back
-text('D+',OX+12.95,OY+24.3,B,w=0.6,h=1.0)
-text('D-',OX+9.1,OY+25.65,B,w=0.6,h=1.0)
 poly([(CX-0.8,OY+40.0),(CX+0.8,OY+40.0),(CX,OY+41.1)],B)
 hatch(OX+8.3,OX+W-8.3,OY+41.75,OY+42.35,B)
 # dragon

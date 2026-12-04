@@ -61,7 +61,7 @@ Power pins, read before wiring:
 - **5V** is USB VBUS after the fuse, with no diode. Do not feed 5 V into this pin while USB is plugged in: the two supplies are tied together and current can flow back into the computer.
 - **3V3** is the regulator output (after JP3). Do not feed 3.3 V into it while the board is powered from USB or the 5V pin.
 
-Test pads: TP1 LED chain output (front), TP2 GND (front), TP3 USB D+ and TP4 USB D- (back, labelled). LED data in (IO8) has no pad; probe it at R6 or the left LED.
+Test pad: TP1, the LED chain output (front). Everything else worth probing is on a header pin; LED data in (IO8) can be probed at R6 or the left LED.
 
 ## Good to know
 
