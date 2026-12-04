@@ -1737,14 +1737,14 @@
 		(layer "F.Cu")
 		(uuid "19dbd97f-4495-43ac-ba85-feb37cf941ba")
 		(transform
-			(translate 3.845 4.035)
-			(rotate 0)
+			(translate 116.7946 125.068)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C14"
-			(at 0 -1.16 0)
+			(at 122.193 -112.9496 90)
 			(layer "F.SilkS")
 			(uuid "5f52b10d-4d28-4570-961a-5ed0ad8e3653")
 			(effects
@@ -1755,7 +1755,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 0 1.16 0)
+			(at 119.873 -112.9496 90)
 			(layer "F.Fab")
 			(uuid "ad277f4a-761a-403b-888b-843aaa74cf3b")
 			(effects
@@ -1766,7 +1766,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 121.033 -112.9496 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "10711ce1-6e21-4b6e-983c-016cc7303d1d")
@@ -1777,7 +1777,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 0 0 0)
+			(at 121.033 -112.9496 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "53d315e0-a8c7-4731-afbc-0f851100497b")
@@ -1788,10 +1788,10 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "985c45b7-f9dd-4d7e-9388-9e374edcf06f")
+			(uuid "36a5e871-5ef8-4f60-9bab-24cc1b984011")
 			(effects
 				(font
 					(size 1 1)
@@ -1800,11 +1800,11 @@
 			)
 		)
 		(property "MPN" "CL05B104KO5NNNC"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "78b5bf2f-ea41-4fa0-8d3b-e61944039cdc")
+			(uuid "2ed351e8-85e3-490c-b165-59a031857178")
 			(effects
 				(font
 					(size 1 1)
@@ -1813,11 +1813,11 @@
 			)
 		)
 		(property "LCSC" "C1525"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "87a3f94a-8991-458a-af15-c8ba9e20b968")
+			(uuid "b21ac62b-85eb-4e2d-bba1-f4074f9532af")
 			(effects
 				(font
 					(size 1 1)
@@ -1826,11 +1826,11 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "414361e1-9a33-4f0b-9a68-41ed133855f8")
+			(uuid "087cfe6f-9386-421b-8126-4f7cbae6cbad")
 			(effects
 				(font
 					(size 1 1)
@@ -1893,7 +1893,7 @@
 			(uuid "4f80f34f-1f93-415d-b154-c0f095096b41")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "ab922773-c71e-45d6-8c39-c476ebe72a26")
 			(effects
@@ -1904,7 +1904,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.48 0)
+			(at -0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -1913,7 +1913,7 @@
 			(uuid "d0f4ad1e-074e-4266-b63c-857c34fc1c3c")
 		)
 		(pad "2" smd roundrect
-			(at 0.48 0)
+			(at 0.48 0 90)
 			(size 0.56 0.62)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8364,14 +8364,14 @@
 		(layer "F.Cu")
 		(uuid "b2b314e7-a884-45fb-91b7-21f4f0eab093")
 		(transform
-			(translate 0.955 2.485)
-			(rotate 0)
+			(translate 115.8626 125.7934)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R12"
-			(at 0 -1.17 0)
+			(at 124.4784 -114.9076 90)
 			(layer "F.SilkS")
 			(uuid "e0268b20-3d51-4649-b2a2-d69dfbdede44")
 			(effects
@@ -8382,7 +8382,7 @@
 			)
 		)
 		(property "Value" "1MR"
-			(at 0 1.17 0)
+			(at 122.1384 -114.9076 90)
 			(layer "F.Fab")
 			(uuid "8e072067-49b1-480c-bc34-58a8d8b3cb5d")
 			(effects
@@ -8393,7 +8393,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 123.3084 -114.9076 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5400b8c4-7eb0-4ef1-9c5a-983c9853f089")
@@ -8404,7 +8404,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 0 0 0)
+			(at 123.3084 -114.9076 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7a5413b7-59b1-4d33-b96c-6cc29eafee26")
@@ -8415,10 +8415,10 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "150803ba-ed26-4311-ba13-1ecde3a0a549")
+			(uuid "ac3b5089-4ef9-41ff-b16e-33ab9977bd28")
 			(effects
 				(font
 					(size 1 1)
@@ -8427,11 +8427,11 @@
 			)
 		)
 		(property "MPN" "0402WGF1004TCE"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a81026d9-245b-4d56-a545-aee2aabb3be0")
+			(uuid "f580f278-dd20-46dd-aab9-56d5b3da8fe0")
 			(effects
 				(font
 					(size 1 1)
@@ -8440,11 +8440,11 @@
 			)
 		)
 		(property "LCSC" "C26083"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2857d2b8-5e48-441c-8a37-98b64e7839c8")
+			(uuid "1b63c06c-193f-4022-b231-70bd4a5b41c1")
 			(effects
 				(font
 					(size 1 1)
@@ -8453,11 +8453,11 @@
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8cced122-8a5e-4c31-96c2-ac3d16870f6a")
+			(uuid "eee0387c-0595-41db-b0a1-b968246851ca")
 			(effects
 				(font
 					(size 1 1)
@@ -8520,7 +8520,7 @@
 			(uuid "5318df16-48ce-4c29-a781-96f0225a7dbf")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "132170d8-0c18-4108-86a2-7336cde3f03b")
 			(effects
@@ -8531,7 +8531,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.51 0)
+			(at -0.51 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -8540,7 +8540,7 @@
 			(uuid "2c9a4acf-00da-47c5-8fd5-6ffd9a8009b8")
 		)
 		(pad "2" smd roundrect
-			(at 0.51 0)
+			(at 0.51 0 90)
 			(size 0.54 0.64)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
