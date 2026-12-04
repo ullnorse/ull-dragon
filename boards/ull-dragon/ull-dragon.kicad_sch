@@ -11213,6 +11213,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 336.55 226.06 0)
@@ -12092,7 +12097,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:D_Zener_Small")
 		(lib_id "Device:D_Zener_Small")
 		(at 283.21 226.06 270)
 		(unit 1)
@@ -12128,6 +12132,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 283.21 226.06 90)
@@ -12156,18 +12165,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "hongjiacheng"
 			(at 283.21 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C20617918"
 			(at 283.21 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4eb261e2-48a4-440f-9ae0-351f7020077e")
@@ -13235,6 +13259,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 99.06 143.51 0)
@@ -13385,6 +13414,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 300.99 220.98 0)
@@ -13413,18 +13447,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 300.99 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C11702"
 			(at 300.99 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "876a5866-9b85-4dff-9d99-be8d1d9c36d6")
@@ -14977,7 +15026,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:Fiducial")
 		(lib_id "Mechanical:Fiducial")
 		(at 247.65 200.66 0)
 		(unit 1)
@@ -15013,6 +15061,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 247.65 200.66 0)
@@ -17022,7 +17075,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:LED_Small")
 		(lib_id "Device:LED_Small")
 		(at 300.99 228.6 90)
 		(unit 1)
@@ -17060,6 +17112,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 300.99 228.6 90)
@@ -17088,18 +17145,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Hubei KENTO Elec"
 			(at 300.99 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C2286"
 			(at 300.99 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "c7589ff9-3bd1-4871-99e8-11f03ad0224f")
@@ -17386,7 +17458,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Device:Polyfuse_Small")
 		(lib_id "Device:Polyfuse_Small")
 		(at 267.97 223.52 90)
 		(unit 1)
@@ -17422,6 +17493,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 267.97 223.52 0)
@@ -17450,18 +17526,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Brightking"
 			(at 267.97 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC" "C269104"
 			(at 267.97 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "051cd600-0999-4bcc-9bc1-4d44fd8fec93")
@@ -18017,75 +18108,6 @@
 			(project "ull-dragon"
 				(path "/ca65e67d-4880-45cb-8d4b-6f3faf991f69"
 					(reference "#PWR050")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "Mechanical:Fiducial")
-		(lib_id "Mechanical:Fiducial")
-		(at 260.35 200.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "b30578f4-cea5-4d02-a565-acb1e48dd11d")
-		(property "Reference" "FID2"
-			(at 260.35 195.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Fiducial"
-			(at 260.35 197.485 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Fiducial:Fiducial_1mm_Mask2mm"
-			(at 260.35 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-		)
-		(property "Datasheet" ""
-			(at 260.35 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Fiducial Marker"
-			(at 260.35 200.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "ull-dragon"
-				(path "/ca65e67d-4880-45cb-8d4b-6f3faf991f69"
-					(reference "FID2")
 					(unit 1)
 				)
 			)
@@ -18812,6 +18834,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 349.25 226.06 0)
@@ -18962,7 +18989,6 @@
 		)
 	)
 	(symbol
-		(lib_name "Mechanical:Fiducial")
 		(lib_id "Mechanical:Fiducial")
 		(at 273.05 200.66 0)
 		(unit 1)
@@ -18998,6 +19024,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 273.05 200.66 0)
@@ -19526,6 +19557,11 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Datasheet" ""
 			(at 323.85 226.06 0)
