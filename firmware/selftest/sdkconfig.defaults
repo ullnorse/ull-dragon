@@ -1,0 +1,7 @@
+# ull-dragon: ESP32-C6-MINI-1-N4, 4 MB flash, console on the built-in USB Serial/JTAG
+CONFIG_IDF_TARGET="esp32c6"
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+# Keep driver/Wi-Fi info logs out of the test report
+CONFIG_LOG_DEFAULT_LEVEL_WARN=y
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
