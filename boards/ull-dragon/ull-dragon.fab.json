@@ -1,8 +1,8 @@
 {
   "kind": "pcb",
-  "name": "ull-dragon dev board, 2-up assembly panel (6 boards = 3 panels)",
+  "name": "ull-dragon dev board, 2-up assembly panel: 3 panels = 6 boards",
   "source": "../ull-dragon-panel/ull-dragon-panel.kicad_pcb",
-  "qty": 6,
+  "qty": 3,
   "options": {
     "layers": 4,
     "thickness_mm": 1.6,
