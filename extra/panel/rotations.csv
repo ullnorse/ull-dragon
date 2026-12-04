@@ -1,0 +1,25 @@
+first_ref,kicad_footprint,lcsc,fab_footprint,offset_deg,pad_fit_mm,origin_dx_mm,origin_dy_mm,basis
+C1,C_0805_2012Metric,C15850,C0805.kicad_mod,0,0.050,0.000,0.000,two-pad part without polarity
+C11,C_0402_1005Metric,C12530,C0402.kicad_mod,0,0.060,0.000,0.000,two-pad part without polarity
+C3,C_0805_2012Metric,C602037,C0805.kicad_mod,0,0.050,0.000,0.000,two-pad part without polarity
+C4,C_0402_1005Metric,C1525,C0402.kicad_mod,0,0.060,0.000,0.000,two-pad part without polarity
+C5,C_0402_1005Metric,C52923,C0402.kicad_mod,0,0.060,0.000,0.000,two-pad part without polarity
+D1,LED_WS2812B-2020_PLCC4_2.0x2.0mm,C52917434,LED-SMD_4P-L2.2-W2.0-P1.00_WS2815C-2020-4P.kicad_mod,0,0.055,0.000,0.000,pads by number; pin names DO/GND/DI/VDD match
+D3,D_SOD-323,C20617918,SOD-323_L1.7-W1.3-LS2.6-RD-1.kicad_mod,0,0.090,0.000,0.000,by pin name: pad 1 = cathode in both
+D4,LED_0603_1608Metric,C2286,LED-SMD_L1.6-W0.8-R-RD.kicad_mod,0,0.037,0.000,0.000,"by pin name: fab pin 1 = anode, KiCad pad 1 = cathode; cathode is on the same side in both"
+F1,Fuse_0805_2012Metric,C269104,F0805.kicad_mod,0,0.163,0.000,0.000,two-pad part without polarity
+J1,USB_C_Receptacle_HRO_TYPE-C-31-M-12,C165948,USB-C_SMD-TYPE-C-31-M-12_1.kicad_mod,0,0.000,0.000,-1.571,"pads by name (A5, A6 ...); fab origin is 1.571 mm nearer the pad row"
+R1,R_0402_1005Metric,C25905,R0402.kicad_mod,0,0.080,0.000,0.000,two-pad part without polarity
+R10,R_0402_1005Metric,C11702,R0402.kicad_mod,0,0.080,0.000,0.000,two-pad part without polarity
+R3,R_0402_1005Metric,C17168,R0402.kicad_mod,0,0.080,0.000,0.000,two-pad part without polarity
+R4,R_0402_1005Metric,C25744,R0402.kicad_mod,0,0.080,0.000,0.000,two-pad part without polarity
+R8,R_0402_1005Metric,C25900,R0402.kicad_mod,0,0.080,0.000,0.000,two-pad part without polarity
+R9,R_0402_1005Metric,C25741,R0402.kicad_mod,0,0.080,0.000,0.000,two-pad part without polarity
+SW1,SW_Push_1P1T_XKB_TS-1187A,C318884,SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5.kicad_mod,0,0.000,0.000,0.000,"fab pads at the same four places (+-3, +-1.85); part is symmetric"
+U1,ESP32-C6-MINI-1,C5736265,WIFIM-SMD_61P-L16.6-W13.2-P0.80-ESP32-C6-MINI-1-N4.kicad_mod,0,0.019,0.000,0.000,pads lined up by number
+U2,SOT-23-5,C51118,SOT-25-5_L2.9-W1.6-P0.95-LS2.8-BL.kicad_mod,90,0.195,0.000,0.000,pads by number; fab pin names match the schematic
+U3,Sensirion_DFN-4_1.5x1.5mm_P0.8mm_SHT4x,C2848306,DFN-4_L1.5-W1.5-P0.8-TL-EP.kicad_mod,0,0.020,0.000,0.000,pads lined up by number
+U4,Bosch_LGA-14_3x2.5mm_P0.5mm,C2836813,LGA-14_L3.0-W2.5-P0.50-BR.kicad_mod,180,0.093,0.000,0.000,pads by number; fab pin names match the schematic
+U5,SOT-23-6,C2687116,SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL.kicad_mod,90,0.012,0.000,0.000,pads by number; fab pin names match the schematic
+U6,MEMSIC_WLP-4_0.8x0.8mm_P0.4mm,C404328,FLIPCHIP-4_L0.8-W0.8-R2-C2-P0.40-TL.kicad_mod,0,0.000,0.000,0.000,pads lined up by number
+U7,Bosch_LGA-10_2x2mm_P0.5mm_BMP580,C22391138,LGA-10_L2.0-W2.0-P0.50-TL_BMP580.kicad_mod,0,0.018,0.000,0.000,pads lined up by number

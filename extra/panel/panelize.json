@@ -1,0 +1,60 @@
+{
+  "layout": {
+    "type": "grid",
+    "rows": 1,
+    "cols": 2,
+    "hspace": "2mm",
+    "vspace": "2mm",
+    "renameref": "{orig}_{n}"
+  },
+  "source": {
+    "type": "auto",
+    "tolerance": "8mm"
+  },
+  "tabs": {
+    "type": "fixed",
+    "hcount": 2,
+    "vcount": 0,
+    "hwidth": "3mm",
+    "vwidth": "3mm"
+  },
+  "cuts": {
+    "type": "mousebites",
+    "drill": "0.5mm",
+    "spacing": "1mm",
+    "offset": "-0.25mm",
+    "prolong": "0.5mm"
+  },
+  "framing": {
+    "type": "frame",
+    "width": "5mm",
+    "hspace": "2mm",
+    "vspace": "6mm",
+    "mintotalwidth": "70mm",
+    "mintotalheight": "70mm",
+    "cuts": "none",
+    "fillet": "2mm"
+  },
+  "tooling": {
+    "type": "3hole",
+    "hoffset": "4mm",
+    "voffset": "3.85mm",
+    "size": "2mm",
+    "paste": false
+  },
+  "fiducials": {
+    "type": "3fid",
+    "hoffset": "10mm",
+    "voffset": "3.85mm",
+    "coppersize": "1mm",
+    "opening": "2mm",
+    "paste": false
+  },
+  "post": {
+    "type": "auto",
+    "millradius": "0.25mm",
+    "reconstructarcs": true,
+    "refillzones": true,
+    "origin": "tl"
+  }
+}

@@ -10,3 +10,6 @@ __pycache__/
 .history/
 datasheets/
 .backplane/worktrees/
+
+# source picture for the back artwork: someone else's image, kept local
+extra/art/dragon-source.png

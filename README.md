@@ -1,35 +1,104 @@
 # ull-dragon
 
-A small ESP32-C6 dev board for learning: USB-C, on-board sensors and two RGB LEDs as eyes, with dragon artwork planned for the back silkscreen. For personal use, not for sale.
+A small ESP32-C6 dev board for learning: Wi-Fi 6, Bluetooth LE and Thread/Zigbee, four sensors on board, two RGB LEDs as eyes, and a dragon on the back.
 
-Status: schematic first draft (rev 0.1). Board layout and artwork not started.
+<p align="center">
+  <img src="docs/img/hero.png" alt="ull-dragon, front" width="48%">
+  <img src="docs/img/hero-back.png" alt="ull-dragon, back" width="48%">
+</p>
 
-## Hardware
+> **Status: rev 0.1, designed and checked, not built yet.** The pictures are 3D renders from KiCad. Nothing here has been powered up, so treat it as untested until a first batch has been brought up.
+
+- 22.86 x 43.18 mm, 4 layers, blue solder mask, white silkscreen
+- USB-C for power and programming, no external programmer needed
+- Two 12-pin headers on a 2.54 mm grid, 20.32 mm apart (breadboard friendly)
+- Every pin labelled on both sides, with the I2C addresses printed on the back
+
+## What is on it
 
 | Block | Part |
 |---|---|
-| MCU | ESP32-C6-MINI-1-N4 (Wi-Fi 6, BLE, 802.15.4, 4 MB flash) |
-| USB | USB-C, native USB Serial/JTAG, USBLC6-2SC6 ESD protection |
-| 3.3 V | AP2112K-3.3 LDO |
-| Temperature / humidity | Sensirion SHT40, I2C 0x44 |
-| Accelerometer + gyroscope | Bosch BMI270, I2C 0x68, INT1 to IO3 through solder jumper JP1 |
-| Magnetometer | MEMSIC MMC5603NJ, I2C 0x30 |
-| Pressure | Bosch BMP580, I2C 0x46, INT to IO4 through solder jumper JP2 |
+| MCU | ESP32-C6-MINI-1-N4 (Wi-Fi 6, BLE 5, 802.15.4, 4 MB flash) |
+| USB | USB-C, native USB Serial/JTAG, ESD protection, 0.5 A resettable fuse and 5 V TVS on VBUS |
+| 3.3 V | AP2112K-3.3 regulator, output through solder jumper JP3 (bridged; cut it to measure 3.3 V current), red power LED |
+| Temperature / humidity | Sensirion SHT40, I2C `0x44`, on a copper-free, slotted corner to keep board heat away |
+| Accelerometer + gyroscope | Bosch BMI270, I2C `0x68`, INT1 to IO3 through solder jumper JP1 |
+| Magnetometer | MEMSIC MMC5603NJ, I2C `0x30` |
+| Pressure | Bosch BMP580, I2C `0x46`, INT to IO4 through solder jumper JP2 |
 | LEDs | 2x WS2812B-2020 chained on IO8, chain output on test pad TP1 |
-| Buttons | RESET (EN), BOOT (IO9) |
-| Connectors | Qwiic (JST-SH 4-pin), 2x 12-pin 2.54 mm headers |
+| Buttons | RESET (EN) and BOOT (IO9) |
+| Mounting | 4x M2 holes (2.2 mm) |
 
-I2C: IO6 = SDA, IO7 = SCL, 4.7k pull-ups, shared by all sensors and the Qwiic connector.
+I2C is on IO6 (SDA) and IO7 (SCL) with 4.7k pull-ups, shared by all sensors and the left header.
 
-Headers, top to bottom:
+<p align="center">
+  <img src="docs/img/front.png" alt="Front" width="36%">
+  &nbsp;&nbsp;&nbsp;
+  <img src="docs/img/back.png" alt="Back" width="36%">
+</p>
 
-- Left (J3): RST, IO2, IO3, IO4, IO5, IO0, IO1, IO6/SDA, IO7/SCL, IO14, IO15, GND
-- Right (J4): TX, RX, IO23, IO22, IO21, IO20, IO19, IO18, IO9/BOOT, GND, 3V3, 5V
+## Pinout
+
+Top to bottom, USB connector at the bottom:
+
+| Left header (J3) | Right header (J4) |
+|---|---|
+| RST | TX |
+| IO2 | RX |
+| IO3 | IO23 |
+| IO4 | IO22 |
+| IO5 | IO21 |
+| IO0 | IO20 |
+| IO1 | IO19 |
+| IO6 / SDA | IO18 |
+| IO7 / SCL | IO9 / BOOT |
+| IO14 | GND |
+| IO15 | 3V3 |
+| GND | 5V |
+
+Power pins, read before wiring:
+
+- **5V** is USB VBUS after the fuse, with no diode. Do not feed 5 V into this pin while USB is plugged in: the two supplies are tied together and current can flow back into the computer.
+- **3V3** is the regulator output (after JP3). Do not feed 3.3 V into it while the board is powered from USB or the 5V pin.
+
+Test pads: TP1 LED chain output (front), TP2 GND (front), TP3 USB D+ and TP4 USB D- (back, labelled). LED data in (IO8) has no pad; probe it at R6 or the left LED.
+
+## Good to know
+
+- **Temperature readings.** The SHT40 sits in the bottom-left corner on an island with no copper and two milled slots, fed by thin tracks. That keeps most board heat away, but for the best reading still measure right after wake, before Wi-Fi and the LEDs come on.
+- **Magnetometer.** It sits mid-board near the module and LEDs, so expect a fixed offset from the board itself; calibrate it out in software.
+- **USB.** D+ and D- run straight from the module to the connector with no series resistors (full-speed USB only; there was no room for the footprints).
+- **Headers** are not fitted by the fab; solder them yourself.
+
+## Firmware
+
+`firmware/selftest/` is a bring-up self-test for ESP-IDF: chip info, I2C scan, sensor IDs and one reading from each, LED colours, BOOT button, Wi-Fi scan and a PASS/FAIL summary over the USB console. It builds for the ESP32-C6 but has not run on hardware yet. See its README for build and flash commands.
+
+## Manufacturing
+
+The module and three of the sensors need the fab's standard assembly service, which takes panels of at least 70 x 70 mm with rails. So the board is ordered as a panel of two, with tooling holes, three panel fiducials and mouse-bite tabs on the long edges.
+
+<p align="center">
+  <img src="docs/img/panel.png" alt="Assembly panel with two boards" width="55%">
+</p>
+
+- `extra/panel/build_panel.sh` rebuilds the panel with KiKit, exports Gerbers, drill, BOM and placement files into `mfg/<date>/`, and runs the order checks (board DRC with schematic parity, ERC, panel DRC, exports against a fresh export).
+- Placement rotations and origins are converted to the fab's footprints with `extra/panel/rotations.csv`. They have not been confirmed in the fab's assembly preview yet; check it when ordering.
 
 ## Files
 
 | Path | Contents |
 |---|---|
-| `boards/ull-dragon/` | KiCad project (schematic; board to come) |
-| `boards/ull-dragon/lib/` | Project symbols, footprints and 3D models |
-| `datasheets/` | Local datasheet copies (not in git) |
+| `boards/ull-dragon/` | KiCad project (schematic and board), with project symbols, footprints and 3D models in `lib/` |
+| `boards/ull-dragon-panel/` | The assembly panel, generated; do not edit by hand |
+| `extra/art/` | `make_silk.py`, which writes the silk labels and back artwork into the board (the source picture it reads is not in the repository) |
+| `extra/panel/` | Panel build, export and check scripts |
+| `mfg/` | Exported panel Gerbers, drill, BOM (`bom.csv`), placement (`cpl.csv`) and check results (`checks.md`) |
+| `firmware/selftest/` | Bring-up self-test firmware |
+| `docs/img/` | The renders on this page |
+
+The design uses a KiCad 10 development build (10.99), so the files may not open in KiCad 9.
+
+## Credits
+
+The form factor follows the Reil Industrial ESP32-C6 dev board. The back artwork is fan art of Blue-Eyes White Dragon from Yu-Gi-Oh!, which belongs to its rights holders; this is a personal project and is not for sale.
