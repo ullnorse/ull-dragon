@@ -11068,16 +11068,6 @@
 		)
 		(uuid "51902e63-ec09-449d-b9b8-790faf3ec50b")
 	)
-	(label "IO1"
-		(at 358.14 213.36 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "51fe97e6-1ce0-4dd9-8d93-70d2e082cbd4")
-	)
 	(label "USB_D-"
 		(at 60.96 58.42 0)
 		(effects
@@ -11347,6 +11337,16 @@
 			(justify left bottom)
 		)
 		(uuid "c9fc4158-9f16-4dd2-b698-2e208ccf6347")
+	)
+	(label "IO4"
+		(at 358.14 213.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cb09fe3b-525e-4df6-bb86-e372d78eec67")
 	)
 	(label "IO5"
 		(at 93.98 203.2 180)
@@ -19119,7 +19119,7 @@
 				)
 			)
 		)
-		(property "Description" "Open by default; bridge to read the 5V pin voltage on IO1 (half of VBUS)"
+		(property "Description" "Open by default. To read the 5V pin on IO4 (half of VBUS): cut JP2 (pressure sensor interrupt) and bridge JP4"
 			(at 347.98 213.36 0)
 			(hide yes)
 			(show_name no)
