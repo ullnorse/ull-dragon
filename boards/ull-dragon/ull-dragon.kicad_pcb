@@ -781,6 +781,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C2836813"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5207de6-9663-4f79-b9c5-f01fcae2769c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/75917366-68db-44b8-8f40-13775ddf8cce")
 		(sheetname "/")
 		(sheetfile "ull-dragon.kicad_sch")
@@ -2768,6 +2781,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C404328"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ba7aaa9d-65a7-40a3-be29-0675eb8400a1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6c69d6fd-e656-4ca8-a1ce-6baadd05c3ce")
 		(sheetname "/")
 		(sheetfile "ull-dragon.kicad_sch")
@@ -4006,6 +4032,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "845bb317-e864-47c1-892d-98eba305ad0a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C22391138"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd35821c-c759-4070-8622-f7a075a30572")
 			(effects
 				(font
 					(size 1 1)
@@ -5260,6 +5299,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3bc8e769-8e96-405f-9e1f-b119baab4765")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2848306"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "779de012-df74-449a-9972-52d6dadca5c3")
 			(effects
 				(font
 					(size 1 1)
@@ -8477,6 +8529,19 @@
 				)
 			)
 		)
+		(property "LCSC" "C5736265"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef980f6d-d4cf-4367-ac6e-f5d90a277e54")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/6d9d24cd-4db9-4578-9831-504962bff701")
 		(sheetname "/")
 		(sheetfile "ull-dragon.kicad_sch")
@@ -10210,6 +10275,32 @@
 				)
 			)
 		)
+		(property "LCSC" "C2687116"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "636c4eee-cff3-4d3c-a1b9-c693ed2ac187")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "UMW"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe1d34f1-99b1-4968-988d-a50e1bf409d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/703adedd-9339-4f26-a199-69a2334cc21a")
 		(sheetname "/")
 		(sheetfile "ull-dragon.kicad_sch")
@@ -10574,6 +10665,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "62646a1f-1d63-4cd4-a05d-97e23c7e9958")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C165948"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4df4b4df-a8c1-4277-b15e-49a2812998ab")
 			(effects
 				(font
 					(size 1 1)
