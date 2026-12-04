@@ -19,12 +19,14 @@ A small ESP32-C6 dev board for learning: Wi-Fi 6, Bluetooth LE and Thread/Zigbee
 | Block | Part |
 |---|---|
 | MCU | ESP32-C6-MINI-1-N4 (Wi-Fi 6, BLE 5, 802.15.4, 4 MB flash) |
-| USB | USB-C, native USB Serial/JTAG, ESD protection, 0.5 A resettable fuse and 5 V TVS on VBUS, Schottky diode to the 5V pin |
-| 3.3 V | AP2112K-3.3 regulator, output through solder jumper JP3 (bridged; cut it to measure 3.3 V current), red power LED |
+| USB | USB-C, native USB Serial/JTAG, SRV05-4 ESD protection, 0.5 A resettable fuse and 5 V TVS on VBUS, Schottky diode to the 5V pin |
+| 3.3 V | RT9080-33 regulator (600 mA, 2 uA quiescent), output through solder jumper JP3 (bridged; cut it to measure 3.3 V current) |
+| Power LED | Red, lit only when USB is plugged in, so it draws nothing on battery power |
+| 5V sense | 1M/1M divider on the 5V pin, to IO4 through solder jumper JP4 (open; see below) |
 | Temperature / humidity | Sensirion SHT40, I2C `0x44`, on a copper-free, slotted corner to keep board heat away |
 | Accelerometer + gyroscope | Bosch BMI270, I2C `0x68`, INT1 to IO3 through solder jumper JP1 |
 | Magnetometer | MEMSIC MMC5603NJ, I2C `0x30`, at the left edge away from the regulator |
-| Pressure | Bosch BMP580, I2C `0x46`, INT to IO4 through solder jumper JP2 |
+| Pressure | Bosch BMP580, I2C `0x46`, INT to IO4 through solder jumper JP2 (bridged) |
 | LEDs | 2x WS2812B-2020 chained on IO8, chain output on test pad TP1 |
 | Buttons | RESET (EN) and BOOT (IO9) |
 | Mounting | 4x M2 holes (2.2 mm) |
@@ -60,6 +62,7 @@ Power pins, read before wiring:
 
 - **5V** is USB VBUS after the fuse and a Schottky diode, so it reads about 0.3-0.45 V below the USB voltage. You can feed 4.5-5.5 V into it; the diode stops that current flowing back into the computer when USB is plugged in too.
 - **3V3** is the regulator output (after JP3). Do not feed 3.3 V into it while the board is powered from USB or the 5V pin.
+- **Reading the 5V pin voltage.** Cut JP2 (the pressure sensor interrupt) and bridge JP4. IO4 then reads half the 5V pin voltage (ADC with 12 dB attenuation). Both jumpers share IO4, so use one or the other.
 
 Test pad: TP1, the LED chain output (front). Everything else worth probing is on a header pin; LED data in (IO8) can be probed at R6 or the left LED.
 
@@ -68,6 +71,8 @@ Test pad: TP1, the LED chain output (front). Everything else worth probing is on
 - **Temperature readings.** The SHT40 sits in the bottom-left corner on an island with no copper and two milled slots, fed by thin tracks. That keeps most board heat away, but for the best reading still measure right after wake, before Wi-Fi and the LEDs come on.
 - **Magnetometer.** It sits at the left edge, away from the regulator, the 3.3 V jumper and the USB power path, but the board still adds a fixed offset; calibrate it out in software.
 - **USB.** D+ and D- run straight from the module to the connector with no series resistors (full-speed USB only; there was no room for the footprints).
+- **Low power.** In deep sleep with the board fed from the 5V pin or a battery, the regulator takes about 2 uA, the two eye LEDs about 1 uA each when dark, the sensors a few uA in their sleep modes and the 5V-sense divider about 2.5 uA. The power LED stays off without USB. Expect roughly 15-20 uA in total, not measured yet.
+- **Revision mark.** The revision and date are etched on an inner copper layer, so both outer sides stay clean.
 - **Headers** are not fitted by the fab; solder them yourself.
 
 ## Firmware

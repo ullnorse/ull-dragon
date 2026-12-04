@@ -24,3 +24,7 @@ U5,SOT-23-6,C2687116,SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL.kicad_mod,90,0.012,0.000,
 U6,MEMSIC_WLP-4_0.8x0.8mm_P0.4mm,C404328,FLIPCHIP-4_L0.8-W0.8-R2-C2-P0.40-TL.kicad_mod,0,0.000,0.000,0.000,pads lined up by number
 U7,Bosch_LGA-10_2x2mm_P0.5mm_BMP580,C22391138,LGA-10_L2.0-W2.0-P0.50-TL_BMP580.kicad_mod,0,0.018,0.000,0.000,pads lined up by number
 D5,D_SOD-323,C7420331,SOD-323_L1.7-W1.3-LS2.5-FD,180,0.010,0.000,0.000,"by pin name: fab pin 1 is the anode, KiCad pad 1 the cathode, so the cathode sits on the opposite side"
+U2,SOT-23-5,C20617299,SOT-23-5_L3.0-W1.5-P0.95-LS2.8-BL,90,0.000,0.000,0.000,pads by number (VIN 1 GND 2 EN 3 NC 4 VOUT 5); fab pin 1 bottom-left like the AP2112K row
+U5,SOT-23-6,C7420376,SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL-1,90,0.000,0.000,0.000,pads by number; fab pin 1 bottom-left like the USBLC6 row
+R10,R_0402_1005Metric,C25879,R0402.kicad_mod,0,0.000,0.000,0.000,two-pad part without polarity
+R11,R_0402_1005Metric,C26083,R0402.kicad_mod,0,0.000,0.000,0.000,two-pad part without polarity
