@@ -12973,6 +12973,12 @@
 				)
 			)
 		)
+		(property "LCSC" "C2848306"
+			(at 304.8 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
 		(pin "1"
 			(uuid "33593802-8574-4a27-84e6-395baa31bbea")
 		)
@@ -14759,6 +14765,12 @@
 				)
 			)
 		)
+		(property "LCSC" "C404328"
+			(at 373.38 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
 		(pin "A1"
 			(uuid "1cac5dcc-4668-488d-8acf-5dfa9b5d90a3")
 		)
@@ -14856,6 +14868,12 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C5736265"
+			(at 190.5 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 		)
 		(pin "1"
 			(uuid "2b00fb87-e42c-4e83-a72d-ac81810d8a9d")
@@ -15366,6 +15384,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C2687116"
+			(at 116.84 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Manufacturer" "UMW"
+			(at 116.84 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
 		(pin "1"
 			(uuid "c580c18a-e62b-459e-913f-e9e817bac6bc")
 		)
@@ -15697,6 +15727,12 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C2836813"
+			(at 304.8 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 		)
 		(pin "1"
 			(uuid "3fd61a5a-95c6-4eaf-9ae0-84bd8666efe8")
@@ -16171,6 +16207,12 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C165948"
+			(at 40.64 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 		)
 		(pin "A1"
 			(uuid "6197c3ae-5172-48d1-a1a6-cf3643de0b2a")
@@ -18534,6 +18576,12 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C22391138"
+			(at 373.38 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
 		)
 		(pin "1"
 			(uuid "cb3231ba-c058-4b32-bd60-5a40c2cf2e5e")
