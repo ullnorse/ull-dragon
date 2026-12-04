@@ -8008,8 +8008,8 @@
 		(size 60.96 119.38)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
-			(width -0.0001)
-			(type default)
+			(width 0.2)
+			(type dash)
 			(color 0 128 51 1)
 		)
 		(fill
@@ -8030,8 +8030,8 @@
 		(size 116.2 68.58)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
-			(width -0.0001)
-			(type default)
+			(width 0.2)
+			(type dash)
 			(color 199 20 20 1)
 		)
 		(fill
@@ -8052,8 +8052,8 @@
 		(size 32.26 45.72)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
-			(width -0.0001)
-			(type default)
+			(width 0.2)
+			(type dash)
 			(color 102 102 102 1)
 		)
 		(fill
@@ -8074,8 +8074,8 @@
 		(size 111 86.36)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
-			(width -0.0001)
-			(type default)
+			(width 0.2)
+			(type dash)
 			(color 0 89 199 1)
 		)
 		(fill
@@ -8096,8 +8096,8 @@
 		(size 96.52 33.02)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
-			(width -0.0001)
-			(type default)
+			(width 0.2)
+			(type dash)
 			(color 140 41 171 1)
 		)
 		(fill
@@ -8118,8 +8118,8 @@
 		(size 88.9 100.33)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
-			(width -0.0001)
-			(type default)
+			(width 0.2)
+			(type dash)
 			(color 0 128 51 1)
 		)
 		(fill
@@ -8137,11 +8137,11 @@
 	(text_box "3.3 V REGULATOR"
 		(exclude_from_sim no)
 		(at 38.1 121.92 0)
-		(size 63.5 35.56)
+		(size 81.28 35.56)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
-			(width -0.0001)
-			(type default)
+			(width 0.2)
+			(type dash)
 			(color 219 110 0 1)
 		)
 		(fill
@@ -8156,14 +8156,58 @@
 		)
 		(uuid "a28216d3-761e-47c3-ac58-58319da47a84")
 	)
-	(text_box "QWIIC + PIN HEADERS"
+	(text_box "USB PROTECTION, POWER LED"
+		(exclude_from_sim no)
+		(at 256.54 199.39 0)
+		(size 60.96 38.1)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.2)
+			(type dash)
+			(color 0 128 128 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "9bd6821a-8465-4ea8-a1cd-fb469a2dc916")
+	)
+	(text_box "MOUNTING HOLES"
+		(exclude_from_sim no)
+		(at 182.88 190.5 0)
+		(size 53.34 17.78)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.2)
+			(type dash)
+			(color 0 128 128 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "cfa34102-4537-4c36-ad0e-97a337ec38de")
+	)
+	(text_box "PIN HEADERS"
 		(exclude_from_sim no)
 		(at 33.02 180.34 0)
 		(size 127 50.8)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
-			(width -0.0001)
-			(type default)
+			(width 0.2)
+			(type dash)
 			(color 0 128 128 1)
 		)
 		(fill
