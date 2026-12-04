@@ -9050,6 +9050,28 @@
 		)
 		(uuid "a28216d3-761e-47c3-ac58-58319da47a84")
 	)
+	(text_box "5V SENSE (IO4)"
+		(exclude_from_sim no)
+		(at 322.58 195.58 0)
+		(size 43.18 33.02)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.2)
+			(type dash)
+			(color 0 128 128 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "5baf8e6c-750a-4571-afde-b32f59b79712")
+	)
 	(text_box "MOUNTING HOLES"
 		(exclude_from_sim no)
 		(at 182.88 190.5 0)
@@ -19077,9 +19099,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "c6ca6c72-217c-450f-ac50-999213c069f4")
 		(property "Reference" "JP4"
