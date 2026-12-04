@@ -14,6 +14,7 @@
 				(size 1 1)
 				(thickness 0.15)
 			)
+				(justify mirror)
 		)
 	)
 	(property "Value" "TestPoint_Pad_D1.0mm_Back"
@@ -25,6 +26,7 @@
 				(size 1 1)
 				(thickness 0.15)
 			)
+				(justify mirror)
 		)
 	)
 	(property "Datasheet" ""
@@ -38,6 +40,7 @@
 				(size 1.27 1.27)
 				(thickness 0.15)
 			)
+				(justify mirror)
 		)
 	)
 	(property "Description" ""
@@ -51,6 +54,7 @@
 				(size 1.27 1.27)
 				(thickness 0.15)
 			)
+				(justify mirror)
 		)
 	)
 	(attr exclude_from_pos_files exclude_from_bom)
@@ -75,6 +79,7 @@
 				(size 1 1)
 				(thickness 0.15)
 			)
+				(justify mirror)
 		)
 	)
 	(pad "1" smd circle
