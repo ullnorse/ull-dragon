@@ -9101,6 +9101,12 @@
 		(uuid "63842391-bef3-451f-961a-3d8105cb5679")
 	)
 	(junction
+		(at 337.82 213.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e788481-455a-4ad9-8c44-566066231764")
+	)
+	(junction
 		(at 149.86 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9117,6 +9123,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ecad72ba-8358-4739-becf-023903d6db13")
+	)
+	(junction
+		(at 330.2 213.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc4e7ca8-62d2-4b6f-8744-f77e47483bd2")
 	)
 	(no_connect
 		(at 317.5 101.6)
@@ -9295,6 +9307,16 @@
 			(type default)
 		)
 		(uuid "1e40790a-a551-476a-937e-b26a552bd772")
+	)
+	(wire
+		(pts
+			(xy 337.82 215.9) (xy 337.82 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f49753d-0dc4-4d87-9936-e152b0b09ce1")
 	)
 	(wire
 		(pts
@@ -9748,6 +9770,16 @@
 	)
 	(wire
 		(pts
+			(xy 330.2 210.82) (xy 330.2 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dae57c1-2e62-4d84-86b4-6417c0257318")
+	)
+	(wire
+		(pts
 			(xy 157.48 66.04) (xy 154.94 66.04)
 		)
 		(stroke
@@ -10148,6 +10180,16 @@
 	)
 	(wire
 		(pts
+			(xy 353.06 213.36) (xy 358.14 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a92fd477-ce16-4bab-b171-bcabed76ee5d")
+	)
+	(wire
+		(pts
 			(xy 96.52 198.12) (xy 93.98 198.12)
 		)
 		(stroke
@@ -10305,6 +10347,16 @@
 			(type default)
 		)
 		(uuid "bb756344-d551-48d0-890f-0a0230d0cb89")
+	)
+	(wire
+		(pts
+			(xy 330.2 213.36) (xy 342.9 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb9cf577-a353-402e-9140-a1d433ef8df8")
 	)
 	(wire
 		(pts
@@ -11015,6 +11067,16 @@
 			(justify right bottom)
 		)
 		(uuid "51902e63-ec09-449d-b9b8-790faf3ec50b")
+	)
+	(label "IO1"
+		(at 358.14 213.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "51fe97e6-1ce0-4dd9-8d93-70d2e082cbd4")
 	)
 	(label "USB_D-"
 		(at 60.96 58.42 0)
