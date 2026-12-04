@@ -12113,7 +12113,7 @@
 				)
 			)
 		)
-		(property "Value" "SMF5.0A"
+		(property "Value" "H5VHD3U"
 			(at 283.21 228.346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12123,7 +12123,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 283.21 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -12151,7 +12151,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMF5.0A"
+		(property "MPN" "H5VHD3U"
 			(at 283.21 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -12163,7 +12163,7 @@
 			(show_name no)
 			(do_not_autoplace yes)
 		)
-		(property "LCSC" "C19077497"
+		(property "LCSC" "C20617918"
 			(at 283.21 226.06 0)
 			(hide yes)
 			(show_name no)
