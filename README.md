@@ -3,8 +3,8 @@
 A small ESP32-C6 dev board for learning: Wi-Fi 6, Bluetooth LE and Thread/Zigbee, four sensors on board, two RGB LEDs as eyes, and a dragon on the back.
 
 <p align="center">
-  <img src="docs/img/hero.png" alt="ull-dragon, front" width="48%">
-  <img src="docs/img/hero-back.png" alt="ull-dragon, back" width="48%">
+  <img src="docs/img/angle-front.png" alt="ull-dragon, front" width="48%">
+  <img src="docs/img/angle-back.png" alt="ull-dragon, back" width="48%">
 </p>
 
 > **Status: rev 0.1, designed and checked, not built yet.** The pictures are 3D renders from KiCad. Nothing here has been powered up, so treat it as untested until a first batch has been brought up.
