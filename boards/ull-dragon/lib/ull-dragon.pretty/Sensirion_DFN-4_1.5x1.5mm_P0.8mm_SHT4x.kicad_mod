@@ -220,7 +220,7 @@
 			(connect_pads
 				(clearance 0)
 			)
-			(min_thickness 0.254)
+			(min_thickness 0.25)
 			(keepout
 				(tracks not_allowed)
 				(vias not_allowed)
@@ -233,8 +233,8 @@
 				(sheetname "")
 			)
 			(fill
-				(thermal_gap 0.508)
-				(thermal_bridge_width 0.508)
+				(thermal_gap 0.5)
+				(thermal_bridge_width 0.5)
 				(island_removal_mode 0)
 			)
 			(polygon
