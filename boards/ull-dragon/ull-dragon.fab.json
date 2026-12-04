@@ -1,8 +1,8 @@
 {
   "kind": "pcb",
-  "name": "ull-dragon dev board",
-  "source": "ull-dragon.kicad_pcb",
-  "qty": 5,
+  "name": "ull-dragon dev board, 2-up assembly panel (6 boards = 3 panels)",
+  "source": "../ull-dragon-panel/ull-dragon-panel.kicad_pcb",
+  "qty": 6,
   "options": {
     "layers": 4,
     "thickness_mm": 1.6,
@@ -12,8 +12,8 @@
     "copper_oz": 1
   },
   "features": {
-    "width_mm": 22.86,
-    "height_mm": 43.18,
+    "width_mm": 70.0,
+    "height_mm": 70.0,
     "min_drill_mm": 0.3,
     "min_track_mm": 0.15,
     "min_space_mm": 0.15

@@ -867,7 +867,7 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "ull-dragon-panel.kicad_pro",
+        "filename": "ull-dragon.kicad_sch",
         "name": "ull-dragon",
         "uuid": "ca65e67d-4880-45cb-8d4b-6f3faf991f69"
       }
