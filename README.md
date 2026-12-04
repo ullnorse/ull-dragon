@@ -19,11 +19,11 @@ A small ESP32-C6 dev board for learning: Wi-Fi 6, Bluetooth LE and Thread/Zigbee
 | Block | Part |
 |---|---|
 | MCU | ESP32-C6-MINI-1-N4 (Wi-Fi 6, BLE 5, 802.15.4, 4 MB flash) |
-| USB | USB-C, native USB Serial/JTAG, ESD protection, 0.5 A resettable fuse and 5 V TVS on VBUS |
+| USB | USB-C, native USB Serial/JTAG, ESD protection, 0.5 A resettable fuse and 5 V TVS on VBUS, Schottky diode to the 5V pin |
 | 3.3 V | AP2112K-3.3 regulator, output through solder jumper JP3 (bridged; cut it to measure 3.3 V current), red power LED |
 | Temperature / humidity | Sensirion SHT40, I2C `0x44`, on a copper-free, slotted corner to keep board heat away |
 | Accelerometer + gyroscope | Bosch BMI270, I2C `0x68`, INT1 to IO3 through solder jumper JP1 |
-| Magnetometer | MEMSIC MMC5603NJ, I2C `0x30` |
+| Magnetometer | MEMSIC MMC5603NJ, I2C `0x30`, at the left edge away from the regulator |
 | Pressure | Bosch BMP580, I2C `0x46`, INT to IO4 through solder jumper JP2 |
 | LEDs | 2x WS2812B-2020 chained on IO8, chain output on test pad TP1 |
 | Buttons | RESET (EN) and BOOT (IO9) |
@@ -58,7 +58,7 @@ Top to bottom, USB connector at the bottom:
 
 Power pins, read before wiring:
 
-- **5V** is USB VBUS after the fuse, with no diode. Do not feed 5 V into this pin while USB is plugged in: the two supplies are tied together and current can flow back into the computer.
+- **5V** is USB VBUS after the fuse and a Schottky diode, so it reads about 0.3-0.45 V below the USB voltage. You can feed 4.5-5.5 V into it; the diode stops that current flowing back into the computer when USB is plugged in too.
 - **3V3** is the regulator output (after JP3). Do not feed 3.3 V into it while the board is powered from USB or the 5V pin.
 
 Test pad: TP1, the LED chain output (front). Everything else worth probing is on a header pin; LED data in (IO8) can be probed at R6 or the left LED.
@@ -66,7 +66,7 @@ Test pad: TP1, the LED chain output (front). Everything else worth probing is on
 ## Good to know
 
 - **Temperature readings.** The SHT40 sits in the bottom-left corner on an island with no copper and two milled slots, fed by thin tracks. That keeps most board heat away, but for the best reading still measure right after wake, before Wi-Fi and the LEDs come on.
-- **Magnetometer.** It sits mid-board near the module and LEDs, so expect a fixed offset from the board itself; calibrate it out in software.
+- **Magnetometer.** It sits at the left edge, away from the regulator, the 3.3 V jumper and the USB power path, but the board still adds a fixed offset; calibrate it out in software.
 - **USB.** D+ and D- run straight from the module to the connector with no series resistors (full-speed USB only; there was no room for the footprints).
 - **Headers** are not fitted by the fab; solder them yourself.
 
