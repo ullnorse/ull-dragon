@@ -41805,6 +41805,14 @@
 		(uuid "2b9b2af5-222e-41b6-9ecd-dd696142ca54")
 	)
 	(segment
+		(start 108.75 112.39)
+		(end 108.769304 112.102786)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "+3V3")
+		(uuid "2bd95861-16d5-41be-a891-e0ff7ca1c153")
+	)
+	(segment
 		(start 104.82 127.42)
 		(end 105.15 127.42)
 		(width 0.15)
@@ -41875,6 +41883,14 @@
 		(layer "F.Cu")
 		(net "+3V3")
 		(uuid "37081855-b42d-4e91-8e46-edc599e41b69")
+	)
+	(segment
+		(start 108.01 131.3)
+		(end 108.28841 131.246809)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "+3V3")
+		(uuid "37679841-3074-4518-a537-b2bfc03b8cb8")
 	)
 	(segment
 		(start 112.6925 125.75)
@@ -43357,6 +43373,14 @@
 		(uuid "d24738ba-549a-44a1-9ef3-8bc729a114ed")
 	)
 	(segment
+		(start 105.294398 126.702132)
+		(end 105.045531 126.656884)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "/VUSB")
+		(uuid "d382d151-6074-45cd-acf7-bcdfc18d1ba2")
+	)
+	(segment
 		(start 120.9 138.9)
 		(end 121.1 138.9)
 		(width 0.3)
@@ -43643,6 +43667,14 @@
 		(layer "B.Cu")
 		(net "/LED_DIN")
 		(uuid "3ac917c1-87c0-418b-8c77-f730d1e775de")
+	)
+	(segment
+		(start 113.382525 111.896536)
+		(end 113.307525 111.859036)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "/LED_DIN")
+		(uuid "646b5e3a-130c-4b40-9c6f-8c93565e2540")
 	)
 	(segment
 		(start 113.307525 111.896536)
