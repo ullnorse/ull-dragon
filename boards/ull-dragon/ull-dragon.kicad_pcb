@@ -11790,8 +11790,9 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C15"
-			(at 113.605 -116.3905 90)
+			(at 0 0 90)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "9179e3cf-77e0-4f5f-93f3-3ae2a7e59a52")
 			(effects
 				(font
@@ -11837,7 +11838,7 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "649a5d85-65bd-425a-b73b-156fe9126e1c")
+			(uuid "3daa1ed6-d14b-469e-93b6-a5ebd041aeb7")
 			(effects
 				(font
 					(size 1 1)
@@ -11850,7 +11851,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bf92cb33-ce17-487f-a758-a6a6a660cb63")
+			(uuid "ee84475c-b19d-4594-aa15-39fd43c740cd")
 			(effects
 				(font
 					(size 1 1)
@@ -11863,7 +11864,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4e3d0f83-bea7-44a1-a674-2f0afd7e9773")
+			(uuid "8e3c60da-75af-4231-ba31-4f5e46aecb31")
 			(effects
 				(font
 					(size 1 1)
@@ -11876,7 +11877,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b39de834-786a-46a1-9fdb-16a018562c57")
+			(uuid "0e76c7be-69d1-4132-abf3-e9d0f87a7423")
 			(effects
 				(font
 					(size 1 1)
@@ -11888,12 +11889,6 @@
 		(path "/78d07423-212b-42ed-ae4d-03be4dc6cdc1")
 		(sheetname "/")
 		(sheetfile "ull-dragon.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
