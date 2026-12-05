@@ -42432,14 +42432,6 @@
 		(uuid "7910f7bf-a96a-4377-af1a-d6cf7a419619")
 	)
 	(segment
-		(start 101.93 126.67)
-		(end 101.27 126.67)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/I2C_SCL")
-		(uuid "7c537f4c-3d17-414d-81d9-0841233540dc")
-	)
-	(segment
 		(start 111.424285 123.666614)
 		(end 111.926153 123.164746)
 		(width 0.15)
@@ -43454,14 +43446,6 @@
 		(layer "F.Cu")
 		(net "Net-(D1-DOUT)")
 		(uuid "994588e4-44d9-48fd-b3bd-a4c0532f5407")
-	)
-	(segment
-		(start 110.090025 119.723775)
-		(end 111.646275 121.280025)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "Net-(D1-DOUT)")
-		(uuid "a0875a07-5629-4f91-9b45-a3045a8d082b")
 	)
 	(segment
 		(start 115.115025 120.942525)
@@ -44631,14 +44615,6 @@
 		(net "/USB_D-")
 		(uuid "e03fffa4-e1b2-434f-a340-ee02968d7b57")
 	)
-	(segment
-		(start 109.98 131.6125)
-		(end 109.98 133.8875)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/USB_D-")
-		(uuid "f2aac28a-ec17-4fee-84c6-d744bd6c16db")
-	)
 	(via
 		(at 110.63 112.4)
 		(size 0.5)
@@ -44718,14 +44694,6 @@
 		(layer "F.Cu")
 		(net "/USB_D+")
 		(uuid "b37f864c-0540-4ef1-b241-2216024d5b2b")
-	)
-	(segment
-		(start 111.88 131.6125)
-		(end 111.88 133.8875)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "/USB_D+")
-		(uuid "cadfc2e7-93b8-4683-b505-f4a2206cc8ba")
 	)
 	(segment
 		(start 111.18 135.399932)
