@@ -715,7 +715,7 @@
     },
     "last_paths": {
       "idf": "",
-      "netlist": "",
+      "netlist": "../../build/ull-dragon.net",
       "plot": "",
       "specctra_dsn": "",
       "step": "",
