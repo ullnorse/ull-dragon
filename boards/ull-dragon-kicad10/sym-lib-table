@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ull-dragon")(type "KiCad")(uri "${KIPRJMOD}/lib/ull-dragon.kicad_sym")(options "")(descr "ull-dragon project symbols"))
+)
