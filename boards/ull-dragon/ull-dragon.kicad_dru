@@ -31,10 +31,10 @@
 	(constraint hole_clearance (min 0.28mm)))
 
 (rule "Small SMD pads use thermal reliefs"
-	(condition "A.Type == 'Pad' && A.Pad_Type == 'SMD' && A.Size_X < 0.7mm && A.Size_Y < 0.7mm")
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'SMD' && A.Size_X < 0.7mm && A.Size_Y < 0.7mm && A.Parent.Reference != 'U4' && A.Parent.Reference != 'U7'")
 	(constraint zone_connection thermal_reliefs)
-	(constraint thermal_spoke_width (opt 0.25mm))
-	(constraint thermal_relief_gap (opt 0.2mm))
+	(constraint thermal_spoke_width (opt 0.3mm))
+	(constraint thermal_relief_gap (opt 0.15mm))
 )
 
 # copper to edge: the project's 0.3mm is as strict as the fab's 0.2mm or stricter
