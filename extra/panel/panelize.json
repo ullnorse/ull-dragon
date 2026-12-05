@@ -12,9 +12,9 @@
     "tolerance": "8mm"
   },
   "tabs": {
-    "type": "fixed",
-    "hcount": 2,
-    "vcount": 0,
+    "type": "plugin",
+    "code": "extra/panel/tabs_plugin.py.FixedOffsetTabs",
+    "arg": "8.0,21.3",
     "hwidth": "3mm",
     "vwidth": "3mm"
   },

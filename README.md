@@ -60,8 +60,8 @@ Top to bottom, USB connector at the bottom:
 
 Power pins, read before wiring:
 
-- **5V** is USB VBUS after the fuse and a Schottky diode, so it reads about 0.3-0.45 V below the USB voltage. You can feed 4.5-5.5 V into it; the diode stops that current flowing back into the computer when USB is plugged in too.
-- **3V3** is the regulator output (after JP3). Do not feed 3.3 V into it while the board is powered from USB or the 5V pin.
+- **5V** is USB VBUS after the fuse and a Schottky diode, so it reads about 0.3-0.45 V below the USB voltage. You can feed 5.0 V into it (5.5 V absolute maximum, set by the regulator); the diode stops that current flowing back into the computer when USB is plugged in too. The pin has no reverse-polarity or surge protection, so check polarity before connecting a supply.
+- **3V3** is the regulator output (after JP3). Do not power the board through this pin: current can flow backwards through the regulator into the 5V side. If you must, cut JP3 first, and never feed it while USB or the 5V pin is also powered.
 - **Reading the 5V pin voltage.** Cut JP2 (the pressure sensor interrupt) and bridge JP4. IO4 then reads half the 5V pin voltage (ADC with 12 dB attenuation). Both jumpers share IO4, so use one or the other.
 
 Test pad: TP1, the LED chain output (front). Everything else worth probing is on a header pin; LED data in (IO8) can be probed at R6 or the left LED.
@@ -71,7 +71,7 @@ Test pad: TP1, the LED chain output (front). Everything else worth probing is on
 - **Temperature readings.** The SHT40 sits in the bottom-left corner on an island with no copper and two milled slots, fed by thin tracks. That keeps most board heat away, but for the best reading still measure right after wake, before Wi-Fi and the LEDs come on.
 - **Magnetometer.** It sits at the left edge, away from the regulator, the 3.3 V jumper and the USB power path, but the board still adds a fixed offset; calibrate it out in software.
 - **USB.** D+ and D- run straight from the module to the connector with no series resistors (full-speed USB only; there was no room for the footprints).
-- **Low power.** In deep sleep with the board fed from the 5V pin or a battery, the regulator takes about 2 uA, the two eye LEDs about 1 uA each when dark, the sensors a few uA in their sleep modes and the 5V-sense divider about 2.5 uA. The power LED stays off without USB. Expect roughly 15-20 uA in total, not measured yet.
+- **Low power.** In deep sleep with the board fed from the 5V pin or a battery, the regulator takes about 2 uA, the two eye LEDs about 1 uA each when dark, the sensors a few uA in their sleep modes the 5V-sense divider about 2.5 uA, and the USB ESD chip (its supply pin sits on the 5V net) up to 5 uA. The power LED stays off without USB. Expect roughly 15-25 uA in total, not measured yet.
 - **Revision mark.** The revision and date are etched on an inner copper layer, so both outer sides stay clean.
 - **Headers** are not fitted by the fab; solder them yourself.
 
