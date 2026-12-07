@@ -1,0 +1,256 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "Bosch_LGA-10_2x2mm_P0.5mm_BMP580"
+		(layer "F.Cu")
+		(descr "Bosch BMP580 LGA-10 2x2x0.8 mm; pads = terminals per datasheet 8.1.2/8.2 (0.25 x 0.275 at +-0.7625); port hole on top; JLC 3D model (C22391138)")
+		(tags "ST HLGA NoLead")
+		(property "Reference" "REF**"
+			(at 0 -1.95 0)
+			(layer "F.SilkS")
+			(uuid "2660eff8-aadc-4326-9eda-3749f6556bad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Bosch_LGA-10_2x2mm_P0.5mm_BMP580"
+			(at 0 1.95 0)
+			(layer "F.Fab")
+			(uuid "d9b053da-b73d-4c45-8809-78be608644e7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26618655-098a-4991-bd4e-ae093be7e6f3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c42a5fb-46fa-4ae1-ba1c-5a104aa36cd0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "package/no_lead"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d32062e0-5922-4b79-ae60-f4624338d8e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.11 -0.685)
+			(end -1.11 -0.87)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5e05a01e-c987-4833-b48d-ad079c5a0df6")
+		)
+		(fp_line
+			(start -1.11 1.11)
+			(end -1.11 0.685)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1d6b17a9-b738-4d04-836f-d6caffaab3f7")
+		)
+		(fp_line
+			(start -0.935 1.11)
+			(end -1.11 1.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "84a67d3b-2f87-4e8f-83a4-f04ca4393be0")
+		)
+		(fp_line
+			(start 0.935 -1.11)
+			(end 1.11 -1.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7fef8c12-6ff1-4215-abb9-aacdb7ec0252")
+		)
+		(fp_line
+			(start 1.11 -1.11)
+			(end 1.11 -0.685)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d824ce44-8728-40d8-83d2-8c2e02c2c789")
+		)
+		(fp_line
+			(start 1.11 0.685)
+			(end 1.11 1.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "134acd23-5609-4a82-ab6a-466ee4fd4a0a")
+		)
+		(fp_line
+			(start 1.11 1.11)
+			(end 0.935 1.11)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "60e602dc-d941-49a1-84e9-15016bfb40cf")
+		)
+		(fp_poly
+			(pts
+				(xy -1.11 -1.11) (xy -1.25 -1.3) (xy -0.97 -1.3)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "f6a67586-93ac-4e21-bf7a-78b010c430fe")
+		)
+		(fp_rect
+			(start -1.25 -1.25)
+			(end 1.25 1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "982bf30a-0815-46ca-8d3e-c63300285142")
+		)
+		(fp_poly
+			(pts
+				(xy -0.5 -1) (xy 1 -1) (xy 1 1) (xy -1 1) (xy -1 -0.5)
+			)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "cd616fcb-531a-411a-9d75-4ffaca4e23a8")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "c2bf765b-4710-4f85-86ab-aa481449a254")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.7625 -0.25)
+			(size 0.275 0.25)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "a3b455ca-6c11-4a34-848d-2f78931fbf2c")
+		)
+		(pad "2" smd rect
+			(at -0.7625 0.25)
+			(size 0.275 0.25)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "21cfacea-8125-4527-8088-e4bdbb0345f5")
+		)
+		(pad "3" smd rect
+			(at -0.5 0.7625)
+			(size 0.25 0.275)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "1c4ff3e4-53a2-467f-8028-532a715b89f0")
+		)
+		(pad "4" smd rect
+			(at 0 0.7625)
+			(size 0.25 0.275)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "963974e2-6a52-4296-8cf3-b7fbca71eb96")
+		)
+		(pad "5" smd rect
+			(at 0.5 0.7625)
+			(size 0.25 0.275)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "9b52ea08-e96e-469a-93e4-42a01d0d89e7")
+		)
+		(pad "6" smd rect
+			(at 0.7625 0.25)
+			(size 0.275 0.25)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "b9f4d6b7-abfd-4f00-89af-66a38cdcb387")
+		)
+		(pad "7" smd rect
+			(at 0.7625 -0.25)
+			(size 0.275 0.25)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "2c1af661-3b0d-426c-a93e-cd6f266b0fa1")
+		)
+		(pad "8" smd rect
+			(at 0.5 -0.7625)
+			(size 0.25 0.275)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "c764b62e-5215-4b97-bcc8-db7510918e0f")
+		)
+		(pad "9" smd rect
+			(at 0 -0.7625)
+			(size 0.25 0.275)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "f1515e84-183a-48c2-b36a-9d4d1c93bad4")
+		)
+		(pad "10" smd rect
+			(at -0.5 -0.7625)
+			(size 0.25 0.275)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "c6be039b-349a-4549-84e0-8b72b83f444f")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib/ull-dragon.3dshapes/Bosch_LGA-10_2x2_BMP580_ee.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+)

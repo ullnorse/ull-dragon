@@ -1,0 +1,268 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "MEMSIC_WLP-4_0.8x0.8mm_P0.4mm"
+		(layer "F.Cu")
+		(descr "MEMSIC WLP-4 0.82x0.82mm, 2x2 balls, 0.4mm pitch, 0.23mm land (MMC5603NJ datasheet Rev B, recommended land pattern)")
+		(tags "WLP-4 WLCSP-4 MMC5603NJ MEMSIC")
+		(property "Reference" "REF**"
+			(at 0 -1.3 0)
+			(layer "F.SilkS")
+			(uuid "3dd108fd-141e-427b-95e7-ac958a86600a")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(property "Value" "MEMSIC_WLP-4_0.8x0.8mm_P0.4mm"
+			(at 0 1.3 0)
+			(layer "F.Fab")
+			(uuid "539e8193-00ef-48d2-b90f-5c885c35ba9e")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.08)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.memsic.com/Public/Uploads/uploadfile/files/20220119/MMC5603NJDatasheetRev.B.pdf"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4cce21b-3741-49ff-a77e-9208530eebbd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d18f267b-142d-494c-a836-0673dc1bf8c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.52 0.52)
+			(end -0.52 0.32)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e760a32b-817b-4de5-bca9-23ec451237a0")
+		)
+		(fp_line
+			(start -0.52 0.52)
+			(end -0.32 0.52)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "803f4c37-f430-4ca0-bf89-7133bee75d52")
+		)
+		(fp_line
+			(start 0.52 -0.52)
+			(end 0.32 -0.52)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "43be93c6-f469-4639-a2d1-23a04b11914b")
+		)
+		(fp_line
+			(start 0.52 -0.52)
+			(end 0.52 -0.32)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "597a8618-4a7f-4a8e-ae6f-f1d8d4491f6c")
+		)
+		(fp_line
+			(start 0.52 0.52)
+			(end 0.32 0.52)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ffc7e8bc-43bb-4289-bf40-d9c372e0d7c7")
+		)
+		(fp_line
+			(start 0.52 0.52)
+			(end 0.52 0.32)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f443a3b1-44a5-43c5-a591-b9b5a83734f0")
+		)
+		(fp_circle
+			(center -0.72 -0.72)
+			(end -0.67 -0.72)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "7cc083d5-12fd-4bb8-a7e6-7401a6b039e3")
+		)
+		(fp_line
+			(start -0.66 -0.66)
+			(end 0.66 -0.66)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a49c3f45-736f-40bf-beeb-b27d97cdcb13")
+		)
+		(fp_line
+			(start -0.66 0.66)
+			(end -0.66 -0.66)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8bb12808-6814-4a2c-9ea8-53f196b90ec7")
+		)
+		(fp_line
+			(start 0.66 -0.66)
+			(end 0.66 0.66)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "1f86755e-0ca4-44d2-8948-9c6ea5d995ce")
+		)
+		(fp_line
+			(start 0.66 0.66)
+			(end -0.66 0.66)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "2f1b5afc-6d6a-484d-9600-3912f1d9fe94")
+		)
+		(fp_line
+			(start -0.41 -0.26)
+			(end -0.26 -0.41)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8910322c-9bd4-4f2b-b339-670d2108eaf3")
+		)
+		(fp_line
+			(start -0.41 0.41)
+			(end -0.41 -0.26)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2c2f1e90-31a6-465e-90cd-25b1ec94ba22")
+		)
+		(fp_line
+			(start -0.26 -0.41)
+			(end 0.41 -0.41)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5a11a407-3f52-4a62-b757-7fe2048378bb")
+		)
+		(fp_line
+			(start 0.41 -0.41)
+			(end 0.41 0.41)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c5c493c2-12ee-48de-b64f-3713ef5b0026")
+		)
+		(fp_line
+			(start 0.41 0.41)
+			(end -0.41 0.41)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b4e09cfb-1207-4684-b036-ebff96f4c2c0")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "60079193-79b7-4bae-83f8-52e72d5c15e7")
+			(effects
+				(font
+					(size 0.2 0.2)
+					(thickness 0.03)
+				)
+			)
+		)
+		(pad "A1" smd circle
+			(at -0.2 -0.2)
+			(size 0.23 0.23)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "7bcb6e23-7ce3-43f6-ac6d-0444ca8572b3")
+		)
+		(pad "A2" smd circle
+			(at 0.2 -0.2)
+			(size 0.23 0.23)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "e2df7e12-1be0-4a96-bc3c-2078ebc20e2d")
+		)
+		(pad "B1" smd circle
+			(at -0.2 0.2)
+			(size 0.23 0.23)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "8ae2c1c5-ccbd-41b8-8ded-3a7750edf686")
+		)
+		(pad "B2" smd circle
+			(at 0.2 0.2)
+			(size 0.23 0.23)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "79b5e7a8-cf0c-45bb-8d58-3cb15d131651")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_BGA.3dshapes/WLP-4_0.83x0.83mm_P0.4mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+)

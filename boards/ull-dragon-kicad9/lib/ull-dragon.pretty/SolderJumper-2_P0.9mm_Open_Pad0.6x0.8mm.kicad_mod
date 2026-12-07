@@ -1,0 +1,123 @@
+(footprint "SolderJumper-2_P0.9mm_Open_Pad0.6x0.8mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Small SMD solder jumper, 0.6 x 0.8 mm pads, 0.3 mm gap, open, no silk")
+	(tags "solder jumper open")
+	(property "Reference" "REF**"
+		(at 0 -1.2 0)
+		(layer "F.SilkS")
+		(uuid "abc4cd33-f072-4827-ab33-a9d2a5dfa45b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SolderJumper-2_P0.9mm_Open_Pad0.6x0.8mm"
+		(at 0 1.2 0)
+		(layer "F.Fab")
+		(uuid "53847910-befe-47ce-b837-1db59845ac21")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1d0aeb85-9e80-4dfd-88e7-69019dc59c88")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "32b3bc91-1b03-46fd-a461-1a2e7a772020")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(zone_connect 1)
+	(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.15 -0.4)
+		(end 0.15 0.4)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "00a4d0e5-c724-4e4b-b6d7-5f0977cdbe54")
+	)
+	(fp_line
+		(start -0.95 -0.65)
+		(end -0.95 0.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1a64895b-0939-42e1-8a8e-ddd55df59347")
+	)
+	(fp_line
+		(start -0.95 -0.65)
+		(end 0.95 -0.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7db6f20c-ce6e-44aa-bff8-c3b5b6e26730")
+	)
+	(fp_line
+		(start 0.95 0.65)
+		(end -0.95 0.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5654dace-ef4e-49bd-b4ac-0f0d1154a3bd")
+	)
+	(fp_line
+		(start 0.95 0.65)
+		(end 0.95 -0.65)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8ca420eb-3e33-4123-8849-ea1a8af8a5b8")
+	)
+	(pad "1" smd rect
+		(at -0.45 0)
+		(size 0.6 0.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "ea4a4367-2be9-4ee4-951e-2299c0e0513c")
+	)
+	(pad "2" smd rect
+		(at 0.45 0)
+		(size 0.6 0.8)
+		(layers "F.Cu" "F.Mask")
+		(uuid "809028f7-242a-46c8-a38c-b1e411828856")
+	)
+	(embedded_fonts no)
+)
